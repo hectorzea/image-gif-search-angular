@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { SideMenuHeaderComponent } from '../../components/side-menu-header/side-menu-header.component';
+import { SideMenuOptionsComponent } from '../../components/side-menu-options/side-menu-options.component';
+
+@Component({
+  selector: 'image-app-dashboard',
+  imports: [RouterOutlet, SideMenuHeaderComponent, SideMenuOptionsComponent],
+  templateUrl: './dashboard.component.html',
+})
+export default class DashboardComponent {}
